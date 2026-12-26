@@ -1,5 +1,7 @@
 # How to Build a Backyard Lizard Shelter
 
+![Generated illustration of a lizard basking on stacked rocks beside a hollow log in a sunny backyard](images/backyard-lizard-shelter.svg)
+
 Lizards are quiet allies in an Australian backyard: skinks, blue-tongues and geckos eat insects and snails, and they ask for very little in return. A simple shelter that offers sun, shade, hiding places and water can turn an ordinary garden corner into habitat they will use for years.
 
 ## Choose the right spot
@@ -12,6 +14,8 @@ Pick a quiet corner away from heavy foot traffic and curious pets, ideally where
 2. **Add refuges.** Stack rocks, terracotta pipes or hollow logs to make crevices and small caves. Leave several entrances so a lizard is never trapped, and make sure the structure is stable.
 3. **Plant around it.** Low native grasses, groundcovers and leaf litter provide cover from predators and attract the insects lizards feed on.
 4. **Provide water.** A shallow dish with a stone ramp, refreshed regularly, lets small lizards drink safely without drowning.
+
+![Generated illustration of a small lizard beside a shallow water dish with a stone ramp, surrounded by native plants and leaf litter](images/lizard-water-and-plants.svg)
 
 ## Keep it safe
 
